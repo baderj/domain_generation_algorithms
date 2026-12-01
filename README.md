@@ -6,7 +6,7 @@ Domain Generation Algorithms (DGAs) of Malware reimplemented in Python.
 <details><summary>banjori (aka MultiBanker 2, BankPatch(er))</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/02/the-dga-of-banjori/](http://johannesbader.ch/2015/02/the-dga-of-banjori/)
+- [https://bin.re/2015/02/the-dga-of-banjori/](https://bin.re/2015/02/the-dga-of-banjori/)
 
 ### Example Domains
 - earnestnessbiophysicalohax.com
@@ -24,9 +24,9 @@ Domain Generation Algorithms (DGAs) of Malware reimplemented in Python.
 <details><summary>bazarbackdoor (aka BazarLoader Team9Backdoor))</summary>
 
 ### Links
-- [https://johannesbader.ch/blog/the-dga-of-bazarbackdoor/](https://johannesbader.ch/blog/the-dga-of-bazarbackdoor/)
-- [https://johannesbader.ch/blog/the-buggy-dga-of-bazarbackdoor/](https://johannesbader.ch/blog/the-buggy-dga-of-bazarbackdoor/)
-- [https://johannesbader.ch/blog/the-buggy-dga-of-bazarbackdoor/](https://johannesbader.ch/blog/yet-another-bazarloader-dga/)
+- [https://bin.re/blog/the-dga-of-bazarbackdoor/](https://bin.re/blog/the-dga-of-bazarbackdoor/)
+- [https://bin.re/blog/the-buggy-dga-of-bazarbackdoor/](https://bin.re/blog/the-buggy-dga-of-bazarbackdoor/)
+- [https://bin.re/blog/the-buggy-dga-of-bazarbackdoor/](https://bin.re/blog/yet-another-bazarloader-dga/)
 
 ### Example Domains
 Real DGA:
@@ -95,7 +95,7 @@ Buggy DGA:
 <details><summary>corebot</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/09/the-dga-of-corebot/](https://johannesbader.ch/2015/09/the-dga-of-corebot/)
+- [https://bin.re/2015/09/the-dga-of-corebot/](https://bin.re/2015/09/the-dga-of-corebot/)
 
 ### Example Domains
 - lkhylm0mhyfuhg.ddns.net
@@ -132,7 +132,7 @@ Buggy DGA:
 <details><summary>dircrypt</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/03/the-dga-of-dircrypt/](http://johannesbader.ch/2015/03/the-dga-of-dircrypt/)
+- [https://bin.re/2015/03/the-dga-of-dircrypt/](https://bin.re/2015/03/the-dga-of-dircrypt/)
 
 ### Example Domains
 - rauggyguyp.com
@@ -151,7 +151,7 @@ Buggy DGA:
 <details><summary>dnschanger (aka Alureon)</summary>
 
 ### Links
-- [https://johannesbader.ch/2016/01/the-dga-in-alureon-dnschanger/](https://johannesbader.ch/2016/01/the-dga-in-alureon-dnschanger/)
+- [https://bin.re/2016/01/the-dga-in-alureon-dnschanger/](https://bin.re/2016/01/the-dga-in-alureon-dnschanger/)
 
 ### Example Domains
 - aktklyvbiu.com
@@ -215,7 +215,7 @@ Buggy DGA:
 <details><summary>kraken/v1 (aka Bobax, Oderoor)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/12/krakens-two-domain-generation-algorithms/](https://johannesbader.ch/2015/12/krakens-two-domain-generation-algorithms/)
+- [https://bin.re/2015/12/krakens-two-domain-generation-algorithms/](https://bin.re/2015/12/krakens-two-domain-generation-algorithms/)
 
 ### Example Domains
 - ibbwnhgh.mooo.com
@@ -234,7 +234,7 @@ Buggy DGA:
 <details><summary>kraken/v2 (aka Bobax, Oderoor)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/12/krakens-two-domain-generation-algorithms/](https://johannesbader.ch/2015/12/krakens-two-domain-generation-algorithms/)
+- [https://bin.re/2015/12/krakens-two-domain-generation-algorithms/](https://bin.re/2015/12/krakens-two-domain-generation-algorithms/)
 
 ### Example Domains
 - xpdbwuimwag.com
@@ -310,7 +310,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 <details><summary>murofet/v1 (aka LICAT)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/](https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/)
+- [https://bin.re/2015/09/three-variants-of-murofets-dga/](https://bin.re/2015/09/three-variants-of-murofets-dga/)
 
 ### Example Domains
 - giywswshrgxcvoqgvrkthmfa.ru
@@ -329,7 +329,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 <details><summary>murofet/v2 (aka LICAT)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/](https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/)
+- [https://bin.re/2015/09/three-variants-of-murofets-dga/](https://bin.re/2015/09/three-variants-of-murofets-dga/)
 
 ### Example Domains
 - cmqvvxtppnibli.biz
@@ -348,7 +348,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 <details><summary>murofet/v3 (aka LICAT)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/](https://johannesbader.ch/2015/09/three-variants-of-murofets-dga/)
+- [https://bin.re/2015/09/three-variants-of-murofets-dga/](https://bin.re/2015/09/three-variants-of-murofets-dga/)
 
 ### Example Domains
 - nxlya47huo61czerb18o51e11d30i55gycwe31lx.ru
@@ -383,7 +383,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 <details><summary>necurs</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/02/the-dgas-of-necurs/](http://johannesbader.ch/2015/02/the-dgas-of-necurs/)
+- [https://bin.re/2015/02/the-dgas-of-necurs/](https://bin.re/2015/02/the-dgas-of-necurs/)
 
 ### Example Domains
 - nccojqvabqvkiwhj.mx
@@ -399,10 +399,37 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 </details>
 
 
+
+<details><summary>NeksMiner</summary>
+
+### Links
+
+- [https://bin.re/blog/advent-of-dgas-day-1/](https://bin.re/blog/advent-of-dgas-day-1/)
+
+### Example Domains
+
+- 4152cb0121.pw
+- 738fc1247b.pw
+- 62ca753db8.pw
+- 2cadb6f6e2.pw
+- ad8d023040.pw
+- 1a445bf72b.pw
+- 470c8ea0d3.pw
+- 2602ccabe7.pw
+- 1053e330fd.pw
+- 03bb6d7784.pw
+- c0031c223e.pw
+- 270ed330ca.pw
+- 1730213a7c.pw
+</details>
+
+
+
+
 <details><summary>newgoz (aka Gameover Zeus, Peer-to-Peer Zeus)</summary>
 
 ### Links
-- [https://johannesbader.ch/2014/12/the-dga-of-newgoz/](https://johannesbader.ch/2014/12/the-dga-of-newgoz/)
+- [https://bin.re/2014/12/the-dga-of-newgoz/](https://bin.re/2014/12/the-dga-of-newgoz/)
 
 ### Example Domains
 - xzz3ug32bale1uo60y7xj6rge.com
@@ -457,7 +484,7 @@ prevomozary-microfemaly.info
 <details><summary>nymaim2</summary>
 
 ### Links
-- [https://johannesbader.ch/2018/04/the-new-domain-generation-algorithm-of-nymaim/](https://johannesbader.ch/2018/04/the-new-domain-generation-algorithm-of-nymaim/)
+- [https://bin.re/2018/04/the-new-domain-generation-algorithm-of-nymaim/](https://bin.re/2018/04/the-new-domain-generation-algorithm-of-nymaim/)
 
 ### Example Domains
 - surfaces-drawing.com
@@ -476,7 +503,7 @@ prevomozary-microfemaly.info
 <details><summary>padcrypt</summary>
 
 ### Links
-- [http://johannesbader.ch/2016/03/the-dga-of-padcrypt/](http://johannesbader.ch/2016/03/the-dga-of-padcrypt/)
+- [https://bin.re/2016/03/the-dga-of-padcrypt/](https://bin.re/2016/03/the-dga-of-padcrypt/)
 
 ### Example Domains
 - elkfcfnacacmofdf.com
@@ -495,7 +522,7 @@ prevomozary-microfemaly.info
 <details><summary>pitou</summary>
 
 ### Links
-- [https://johannesbader.ch/2019/07/the-dga-of-pitou/](https://johannesbader.ch/2019/07/the-dga-of-pitou/)
+- [https://bin.re/2019/07/the-dga-of-pitou/](https://bin.re/2019/07/the-dga-of-pitou/)
 
 ### Example Domains
 - --------------+
@@ -533,7 +560,7 @@ prevomozary-microfemaly.info
 <details><summary>proslikefan</summary>
 
 ### Links
-- [https://johannesbader.ch/2016/06/proslikefan/](https://johannesbader.ch/2016/06/proslikefan/)
+- [https://bin.re/2016/06/proslikefan/](https://bin.re/2016/06/proslikefan/)
 
 ### Example Domains
 - flarvcpk.eu
@@ -567,7 +594,7 @@ prevomozary-microfemaly.info
 <details><summary>pykspa/improved</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/03/the-dga-of-pykspa/](http://johannesbader.ch/2015/03/the-dga-of-pykspa/)
+- [https://bin.re/2015/03/the-dga-of-pykspa/](https://bin.re/2015/03/the-dga-of-pykspa/)
 
 ### Example Domains
 - uammskmq.org
@@ -586,7 +613,7 @@ prevomozary-microfemaly.info
 <details><summary>pykspa/precursor</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/07/pykspas-inferior-dga-version/](http://johannesbader.ch/2015/07/pykspas-inferior-dga-version/)
+- [https://bin.re/2015/07/pykspas-inferior-dga-version/](https://bin.re/2015/07/pykspas-inferior-dga-version/)
 
 ### Example Domains
 - llfwhgn.com
@@ -605,7 +632,7 @@ prevomozary-microfemaly.info
 <details><summary>qadars</summary>
 
 ### Links
-- [https://www.johannesbader.ch/2016/04/the-dga-of-qadars/](https://www.johannesbader.ch/2016/04/the-dga-of-qadars/)
+- [https://www.bin.re/2016/04/the-dga-of-qadars/](https://www.bin.re/2016/04/the-dga-of-qadars/)
 
 ### Example Domains
 - jk9enwhansl2.org
@@ -624,7 +651,7 @@ prevomozary-microfemaly.info
 <details><summary>qakbot</summary>
 
 ### Links
-- [https://johannesbader.ch/2016/02/the-dga-of-qakbot/](https://johannesbader.ch/2016/02/the-dga-of-qakbot/)
+- [https://bin.re/2016/02/the-dga-of-qakbot/](https://bin.re/2016/02/the-dga-of-qakbot/)
 
 ### Example Domains
 - bqkrtxgkmriwsiwcngtivpx.info
@@ -644,7 +671,7 @@ prevomozary-microfemaly.info
 ### Links
 - [https://www.kyberturvallisuuskeskus.fi/en/news/qsnatch-malware-designed-qnap-nas-devices](https://www.kyberturvallisuuskeskus.fi/en/news/qsnatch-malware-designed-qnap-nas-devices)
 
-- [https://johannesbader.ch/blog/the-dga-of-qsnatch/](https://johannesbader.ch/blog/the-dga-of-qsnatch/)
+- [https://bin.re/blog/the-dga-of-qsnatch/](https://bin.re/blog/the-dga-of-qsnatch/)
 
 ### Example Domains
 - t2q2r.cf
@@ -663,7 +690,7 @@ prevomozary-microfemaly.info
 <details><summary>ramnit</summary>
 
 ### Links
-- [https://johannesbader.ch/2014/12/the-dga-of-ramnit/](https://johannesbader.ch/2014/12/the-dga-of-ramnit/)
+- [https://bin.re/2014/12/the-dga-of-ramnit/](https://bin.re/2014/12/the-dga-of-ramnit/)
 
 ### Example Domains
 - knpqxlxcwtlvgrdyhd.com
@@ -682,7 +709,7 @@ prevomozary-microfemaly.info
 <details><summary>ranbyus/may</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/05/the-dga-of-ranbyus/](http://johannesbader.ch/2015/05/the-dga-of-ranbyus/)
+- [https://bin.re/2015/05/the-dga-of-ranbyus/](https://bin.re/2015/05/the-dga-of-ranbyus/)
 
 ### Example Domains
 - ikwoqkwuajpbyx.com
@@ -701,7 +728,7 @@ prevomozary-microfemaly.info
 <details><summary>ranbyus/september</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/09/ranbyuss-dga-revisited/](http://johannesbader.ch/2015/09/ranbyuss-dga-revisited/)
+- [https://bin.re/2015/09/ranbyuss-dga-revisited/](https://bin.re/2015/09/ranbyuss-dga-revisited/)
 
 ### Example Domains
 - jxbdxeyxttdmcjagi.me
@@ -750,7 +777,7 @@ prevomozary-microfemaly.info
 <details><summary>shiotob (aka Urlzone, Bebloh)</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/01/the-dga-of-shiotob/](https://johannesbader.ch/2015/01/the-dga-of-shiotob/)
+- [https://bin.re/2015/01/the-dga-of-shiotob/](https://bin.re/2015/01/the-dga-of-shiotob/)
 
 ### Example Domains
 - wtipubctwiekhir.net
@@ -769,7 +796,7 @@ prevomozary-microfemaly.info
 <details><summary>simda (aka Shiz)</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/03/the-dga-of-simda-shiz/](http://johannesbader.ch/2015/03/the-dga-of-simda-shiz/)
+- [https://bin.re/2015/03/the-dga-of-simda-shiz/](https://bin.re/2015/03/the-dga-of-simda-shiz/)
 
 ### Example Domains
 - gatyfus.com
@@ -788,7 +815,7 @@ prevomozary-microfemaly.info
 <details><summary>sisron (aka TOMB, Win32/Agent.WRQ, Trojan.Scar)</summary>
 
 ### Links
-- [https://www.johannesbader.ch/2016/06/the-dga-of-sisron/](https://www.johannesbader.ch/2016/06/the-dga-of-sisron/)
+- [https://www.bin.re/2016/06/the-dga-of-sisron/](https://www.bin.re/2016/06/the-dga-of-sisron/)
 
 ### Example Domains
 - mdiwnjiwmtya.com
@@ -826,7 +853,7 @@ prevomozary-microfemaly.info
 <details><summary>symmi</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/01/the-dga-of-symmi/](http://johannesbader.ch/2015/01/the-dga-of-symmi/)
+- [https://bin.re/2015/01/the-dga-of-symmi/](https://bin.re/2015/01/the-dga-of-symmi/)
 
 ### Example Domains
 - ogovugtuipawi.ddns.net
@@ -864,7 +891,7 @@ prevomozary-microfemaly.info
 <details><summary>tinba (aka TinyBanker, Zusy)</summary>
 
 ### Links
-- [http://johannesbader.ch/2015/04/new-top-level-domains-for-tinbas-dga/](http://johannesbader.ch/2015/04/new-top-level-domains-for-tinbas-dga/)
+- [https://bin.re/2015/04/new-top-level-domains-for-tinbas-dga/](https://bin.re/2015/04/new-top-level-domains-for-tinbas-dga/)
 
 ### Example Domains
 - blackfreeqazyio.cc
@@ -930,7 +957,7 @@ prevomozary-microfemaly.info
 <details><summary>unnamed_javascript_dga</summary>
 
 ### Links
-- [https://johannesbader.ch/2015/11/a-javascript-based-dga/](https://johannesbader.ch/2015/11/a-javascript-based-dga/)
+- [https://bin.re/2015/11/a-javascript-based-dga/](https://bin.re/2015/11/a-javascript-based-dga/)
 
 ### Example Domains
 - rxxeqcoy.cc
@@ -983,7 +1010,7 @@ prevomozary-microfemaly.info
 <details><summary>zloader</summary>
 
 ### Links
-- [https://johannesbader.ch/blog/the-dga-of-zloader/](https://johannesbader.ch/blog/the-dga-of-zloader/)
+- [https://bin.re/blog/the-dga-of-zloader/](https://bin.re/blog/the-dga-of-zloader/)
 
 
 ### Example Domains
