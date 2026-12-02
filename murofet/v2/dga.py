@@ -46,6 +46,7 @@ if __name__=="__main__":
     # -k D6D7A4BE
     # -k DEADC2DE
     # -k D6D7A4B1
+    # -k 4522F701
     parser = argparse.ArgumentParser()
     parser.add_argument("-d", "--date", help="date for which to generate domains")
     parser.add_argument("-k", "--key", help="key", default=None)
