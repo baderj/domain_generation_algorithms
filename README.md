@@ -556,6 +556,25 @@ prevomozary-microfemaly.info
 - escapenearly.net
 </details>
 
+<details><summary>preved</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-3/](https://bin.re/blog/advent-of-dgas-day-3/)
+
+### Example Domains
+- icmok.tk
+- lgigqehiscq.st
+- uibesooycus.museum
+- mwnkqykcnqass.st
+- tkmqomlka.mp
+- xukbc.tk
+- klgbs.cd
+- vazqtcrmdt.vg
+- qgvkbugrqwky.ws
+- pdcjgiobbkl.ws
+</details>
+
+
 
 <details><summary>proslikefan</summary>
 
