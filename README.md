@@ -519,6 +519,25 @@ prevomozary-microfemaly.info
 </details>
 
 
+<details><summary>partisan dns</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-4/](https://bin.re/blog/advent-of-dgas-day-4/)
+
+### Example Domains
+- vpnosljjk.top
+- vpnosljjk.link
+- vpnosljjk.cyou
+- vpnosljjk.pro
+- vpnosljjk.me
+- vpnosljjk.my
+- vpnosljjk.buzz
+- vpnosljjk.info
+- vpnosljjk.space
+
+</details>
+
+
 <details><summary>pitou</summary>
 
 ### Links
