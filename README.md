@@ -926,6 +926,27 @@ prevomozary-microfemaly.info
 </details>
 
 
+<details><summary>tengu</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-5/](https://bin.re/blog/advent-of-dgas-day-5/)
+
+### Example Domains
+
+- ukcbjbvulibv.site
+- kvpcumkwtank.space
+- aptcfwaybtzz.online
+- rkhdqgfzjlve.top
+- reldcrubrthu.space
+- hpyedratzmtj.xyz
+- ykcuobpviepy.top
+- oeqvamexqxbd.online
+- oztvlwkzypns.xyz
+- fjhvwgzbghji.top
+
+</details>
+
+
 <details><summary>tinba (aka TinyBanker, Zusy)</summary>
 
 ### Links
