@@ -19,6 +19,13 @@ Domain Generation Algorithms (DGAs) of Malware reimplemented in Python.
 - sgjxestnessbiophysicalohax.com
 - igjyestnessbiophysicalohax.com
 - zxahestnessbiophysicalohax.com
+
+Inspect the 1,000-domain sequence produced by the Banjori reference implementation.
+
+Run it now, within your browser:
+
+[![Run the Banjori example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/baderj/domain_generation_algorithms?entrypoint=banjori/dga.py)
+
 </details>
 
 <details><summary>bazarbackdoor (aka BazarLoader Team9Backdoor))</summary>
