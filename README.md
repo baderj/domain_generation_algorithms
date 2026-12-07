@@ -500,6 +500,27 @@ prevomozary-microfemaly.info
 </details>
 
 
+<details><summary>ousaban</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-7/](https://bin.re/blog/advent-of-dgas-day-7/)
+
+### Example Domains
+
+- akib3d1a7a5.zapto.org
+- aki8f6048b2.zapto.org
+- aki696e9c05.zapto.org
+- akie22207f3.zapto.org
+- aki11f3d428.zapto.org
+- akibcac45f5.zapto.org
+- aki7631850d.zapto.org
+- akic9c88be3.zapto.org
+- aki09485265.zapto.org
+- akib18e2908.zapto.org
+
+</details>
+
+
 <details><summary>padcrypt</summary>
 
 ### Links
