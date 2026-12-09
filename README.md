@@ -3,6 +3,24 @@ Domain Generation Algorithms (DGAs) of Malware reimplemented in Python.
 
 ## Overview
 
+<details><summary>bailigong</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-9/](https://bin.re/blog/advent-of-dgas-day-9/)
+
+### Example Domains
+- 294136f78e.xyz
+- 9f2943bfb2.xyz
+- 6f4c6e265f.xyz
+- 4411f65a63.xyz
+- 46b2dc794f.xyz
+- e5d3b0b760.xyz
+- dfae2768b5.xyz
+- 49b55f6b0b.xyz
+- 37f41906f5.xyz
+- 7b59504f90.xyz
+</details>
+
 <details><summary>banjori (aka MultiBanker 2, BankPatch(er))</summary>
 
 ### Links
