@@ -483,6 +483,23 @@ prevomozary-microfemaly.info
 </details>
 
 
+<details><summary>nitol</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-10/](https://bin.re/blog/advent-of-dgas-day-10/)
+
+### Example Domains
+- yieumsmgxsfm.com
+- scmumgmgxsfm.com
+- aaeaeemgxsfm.com
+- cecwcimgxsfm.com
+- ayocggmgxsfm.com
+- gsokummgxsfm.com
+- qukeoemgxsfm.com
+- aaaaaamgxsfm.com
+- wasoegmgxsfm.com
+</details>
+
 <details><summary>nymaim</summary>
 
 ### Example Domains
