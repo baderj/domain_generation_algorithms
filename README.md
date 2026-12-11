@@ -668,6 +668,25 @@ prevomozary-microfemaly.info
 </details>
 
 
+<details><summary>pyarmor</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-11/](https://bin.re/blog/advent-of-dgas-day-11/)
+
+### Example Domains
+- 9fw98vvfrvgrgvk.top
+- 9mkhsgozi2sxswf.top
+- 9yogc33rzv5rgdv.top
+- 9gg8enyk5pesic3.top
+- 9fw98vvfrvgrgvk.cfd
+- 9mkhsgozi2sxswf.cfd
+- 9yogc33rzv5rgdv.cfd
+- 9gg8enyk5pesic3.cfd
+- 9fw98vvfrvgrgvk.sbs
+- 9mkhsgozi2sxswf.sbs
+</details>
+
+
 <details><summary>pykspa/improved</summary>
 
 ### Links
