@@ -180,6 +180,25 @@ Buggy DGA:
 </details>
 
 
+<details><summary>eris</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-12/](https://bin.re/blog/advent-of-dgas-day-12/)
+
+### Example Domains
+- b5b9c7b9.duckdns.org
+- b5b9c7b9.com
+- b5b9c7b9.net
+- b5b9c7b9.xyz
+- b5b9c7b9.org
+- 0023187e.duckdns.org
+- 0023187e.com
+- 0023187e.net
+- 0023187e.xyz
+- 0023187e.org
+</details>
+
+
 <details><summary>fobber (aka Tinba v3)</summary>
 
 ### Example Domains
