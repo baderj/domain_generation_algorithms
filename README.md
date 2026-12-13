@@ -90,6 +90,15 @@ Buggy DGA:
 - xp0btfgegbo.life
 </details>
 
+<details><summary>caphaw</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-13/](https://bin.re/blog/advent-of-dgas-day-13/)
+
+### Example Domains
+- 1f5f67fqx1kgdt.doks.cc
+</details>
+
 
 <details><summary>chinad</summary>
 
