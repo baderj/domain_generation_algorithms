@@ -156,6 +156,25 @@ Buggy DGA:
 </details>
 
 
+<details><summary>DarkWatchman</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-15/](https://bin.re/blog/advent-of-dgas-day-15/)
+
+### Example Domains
+- 4ad74aab.xyz
+- 4ad74aab.cfd
+- 4ad74aab.sbs
+- 4ad74aab.fun
+- f35da600.xyz
+- f35da600.cfd
+- f35da600.sbs
+- f35da600.fun
+- f35da600.space
+- f35da600.biz.ua
+</details>
+
+
 <details><summary>dircrypt</summary>
 
 ### Links
