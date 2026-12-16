@@ -137,6 +137,24 @@ Buggy DGA:
 - uliry8knadmpmdm4wti6oro.ddns.net
 </details>
 
+<details><summary>cvmega</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-16/](https://bin.re/blog/advent-of-dgas-day-16/)
+
+### Example Domains
+- vviukjdsjnj25i5.hopto.org
+- vviukjdsjnj25i5.3utilities.com
+- vviukjdsjnj25i5.bounceme.net
+- vviukjdsjnj25i5.ddnsking.com
+- vviukjdsjnj25i5.gotdns.ch
+- vviukjdsjnj25i5.freedynamicdns.org
+- vviukjdsjnj25i5.myftp.org
+- vviukjdsjnj25i5.webhop.me
+- vviukjdsjnj25i5.top
+- vviukjdsjnj25i5.cc
+</details>
+
 <details><summary>darkcracks</summary>
 
 ### Links
