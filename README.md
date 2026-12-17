@@ -275,6 +275,24 @@ Buggy DGA:
 - app2.winsoft9.com
 </details>
 
+<details><summary>free-pascal-miner</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-17/](https://bin.re/blog/advent-of-dgas-day-17/)
+
+### Example Domains
+- www.kM6dVnfHXh.com
+- www.ls8aNR9Mbq.com
+- www.59LekQVfCq.com
+- www.0wE1wppf1E.com
+- www.1wsd0qG0Uv.com
+- www.TViYdOBGuM.com
+- www.JOG7qAz9PY.com
+- www.Dg0hOYhB46.com
+- www.CSerQzVBAr.com
+- www.ubiDuiSDJa.com
+</details>
+
 
 <details><summary>gozi (aka Ursnif, Snifula, Papras)</summary>
 
