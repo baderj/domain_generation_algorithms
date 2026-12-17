@@ -174,7 +174,7 @@ Buggy DGA:
 </details>
 
 
-<details><summary>DarkWatchman</summary>
+<details><summary>darkwatchman</summary>
 
 ### Links
 - [https://bin.re/blog/advent-of-dgas-day-15/](https://bin.re/blog/advent-of-dgas-day-15/)
@@ -501,7 +501,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 
 
 
-<details><summary>NeksMiner</summary>
+<details><summary>neksminer</summary>
 
 ### Links
 
@@ -1190,7 +1190,7 @@ prevomozary-microfemaly.info
 </details>
 
 
-<details><summary>UpdateService</summary>
+<details><summary>updateservice</summary>
 
 ### Links
 - [https://bin.re/blog/advent-of-dgas-day-14/](https://bin.re/blog/advent-of-dgas-day-14/)
