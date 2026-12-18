@@ -192,7 +192,7 @@ Buggy DGA:
 </details>
 
 
-<details><summary>DarkWatchman</summary>
+<details><summary>darkwatchman</summary>
 
 ### Links
 - [https://bin.re/blog/advent-of-dgas-day-15/](https://bin.re/blog/advent-of-dgas-day-15/)
@@ -291,6 +291,24 @@ Buggy DGA:
 - app2.winsoft7.com
 - app2.winsoft8.com
 - app2.winsoft9.com
+</details>
+
+<details><summary>free-pascal-miner</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-17/](https://bin.re/blog/advent-of-dgas-day-17/)
+
+### Example Domains
+- www.kM6dVnfHXh.com
+- www.ls8aNR9Mbq.com
+- www.59LekQVfCq.com
+- www.0wE1wppf1E.com
+- www.1wsd0qG0Uv.com
+- www.TViYdOBGuM.com
+- www.JOG7qAz9PY.com
+- www.Dg0hOYhB46.com
+- www.CSerQzVBAr.com
+- www.ubiDuiSDJa.com
 </details>
 
 
@@ -501,7 +519,7 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 
 
 
-<details><summary>NeksMiner</summary>
+<details><summary>neksminer</summary>
 
 ### Links
 
@@ -1190,7 +1208,7 @@ prevomozary-microfemaly.info
 </details>
 
 
-<details><summary>UpdateService</summary>
+<details><summary>updateservice</summary>
 
 ### Links
 - [https://bin.re/blog/advent-of-dgas-day-14/](https://bin.re/blog/advent-of-dgas-day-14/)
