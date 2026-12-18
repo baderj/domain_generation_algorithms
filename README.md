@@ -3,6 +3,24 @@ Domain Generation Algorithms (DGAs) of Malware reimplemented in Python.
 
 ## Overview
 
+<details><summary>azerty-bot</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-18/](https://bin.re/blog/advent-of-dgas-day-18/)
+
+### Example Domains
+- azertyuiopqsdfghjklmwxcvbn123456789.com
+- zzertyuiopqsdfghjklmwxcvbn123456789.com
+- ezertyuiopqsdfghjklmwxcvbn123456789.com
+- rzertyuiopqsdfghjklmwxcvbn123456789.com
+- tzertyuiopqsdfghjklmwxcvbn123456789.com
+- yzertyuiopqsdfghjklmwxcvbn123456789.com
+- uzertyuiopqsdfghjklmwxcvbn123456789.com
+- izertyuiopqsdfghjklmwxcvbn123456789.com
+- ozertyuiopqsdfghjklmwxcvbn123456789.com
+- pzertyuiopqsdfghjklmwxcvbn123456789.com
+</details>
+
 <details><summary>bailigong</summary>
 
 ### Links
