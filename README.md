@@ -331,6 +331,25 @@ Buggy DGA:
 </details>
 
 
+<details><summary>gutenberg</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-18/](https://bin.re/blog/advent-of-dgas-day-18/)
+
+### Example Domains
+- amkodlanuahxeitdBbxiegibfhyvInyBlne.com
+- amkspcoeissnmbmaatAesmenihkhonrtgds.com
+- amknudotctambmaatAesmenihkhonrtgdsg.com
+- amkmvheewteGNagnltoaateibnloyefrscw.com
+- amkpoiottGcannyetiasgdeawlyotontsbe.com
+- amkooosepxnrghisesmenihkhonrtgdsgOr.com
+- amkutivpeceqifmronkuoesrllaluoskrai.com
+- amkctiaoedpnesitiskrnassstnrheenrkn.com
+- amklighllsophopdiettndtoaWueivhhcma.com
+- amkaeilomsuiltenttegennPmhmeaeetdab.com
+</details>
+
+
 <details><summary>kraken/v1 (aka Bobax, Oderoor)</summary>
 
 ### Links
