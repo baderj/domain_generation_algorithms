@@ -118,6 +118,24 @@ Buggy DGA:
 </details>
 
 
+<details><summary>chihi</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-20/](https://bin.re/blog/advent-of-dgas-day-20/)
+
+### Example Domains
+- e1944fa207.cc
+- e1944fa231.cc
+- e1944fa2bj.cc
+- e1944fa2pp.cc
+- e1944fa39j.cc
+- e1944fa3z1.cc
+- e1944fa4u7.cc
+- e1944fa5v1.cc
+- e1944fa71j.cc
+- e1944fa8dp.cc
+</details>
+
 <details><summary>chinad</summary>
 
 ### Links
