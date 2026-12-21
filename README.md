@@ -448,6 +448,25 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 </details>
 
 
+<details><summary>mltbackdoor</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-21/](https://bin.re/blog/advent-of-dgas-day-21/)
+
+### Example Domains
+- vjvzc9ycjr7.com
+- jq3y3lz6ysa.com
+- 8v4cxb7j1d9.com
+- yzlq61wwoyt.com
+- n3m40749rjs.com
+- c8nitxt2e4b.com
+- 2c4w3n1fhob.com
+- rg5awdps59u.com
+- hl6oqje58uu.com
+- 69n2z9mivfd.com
+</details>
+
+
 <details><summary>monerodownloader</summary>
 
 ### Example Domains
