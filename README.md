@@ -448,6 +448,25 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 </details>
 
 
+<details><summary>mewsei</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-22/](https://bin.re/blog/advent-of-dgas-day-22/)
+
+### Example Domains
+- seukhualtaihibq.no-ip.org
+- beliofifsalomu.no-ip.org
+- arxuvialeqhic.no-ip.org
+- xiqianiso.no-ip.org
+- wogiexifqeorxom.no-ip.org
+- ufiwotikronuniq.no-ip.org
+- urpiudtuqeequ.no-ip.org
+- xoalgaogtiibq.no-ip.org
+- nofakinuuwucf.no-ip.org
+- ocxiguovnomio.no-ip.org
+</details>
+
+
 <details><summary>mltbackdoor</summary>
 
 ### Links
