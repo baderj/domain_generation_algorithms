@@ -448,6 +448,25 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 </details>
 
 
+<details><summary>mcstorm</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-24/](https://bin.re/blog/advent-of-dgas-day-24/)
+
+### Example Domains
+- zMTIZsBKVoNSfS4U0c8mt3FC.top
+- POnOxk0qN1nw8o6enevUhGJO.top
+- V1zy4I0szsxiDSD1NaJ3dyBW.top
+- 4Y6yzoNSrmTyZWT1bCZm4GDm.top
+- PkHArOHSrUdKNMtg0MjEpQr7.top
+- Rg2gHkDEliHeP10YTQt7t5dm.top
+- VYFc8ydOL9n38oXkBqFKr9ZU.top
+- D5paJGD9TCrmRYF7j9vMVexM.top
+- BkhMjKvEVWFofwtKnkBY8Y4a.top
+- BM4eT729tI6kt5pCPs0WdY0g.top
+</details>
+
+
 <details><summary>mltbackdoor</summary>
 
 ### Links
