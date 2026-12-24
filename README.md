@@ -467,6 +467,25 @@ Time independent version in `dga.py`, time-dependent version in `dga-td.py`.
 </details>
 
 
+<details><summary>mewsei</summary>
+
+### Links
+- [https://bin.re/blog/advent-of-dgas-day-22/](https://bin.re/blog/advent-of-dgas-day-22/)
+
+### Example Domains
+- seukhualtaihibq.no-ip.org
+- beliofifsalomu.no-ip.org
+- arxuvialeqhic.no-ip.org
+- xiqianiso.no-ip.org
+- wogiexifqeorxom.no-ip.org
+- ufiwotikronuniq.no-ip.org
+- urpiudtuqeequ.no-ip.org
+- xoalgaogtiibq.no-ip.org
+- nofakinuuwucf.no-ip.org
+- ocxiguovnomio.no-ip.org
+</details>
+
+
 <details><summary>mltbackdoor</summary>
 
 ### Links
@@ -1119,6 +1138,24 @@ prevomozary-microfemaly.info
 - mjqwntiwmtya.com
 </details>
 
+
+<details><summary>suomirat</summary>
+
+### Links
+- [https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke#observables-and-indicators-of-compromise](https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke#observables-and-indicators-of-compromise)
+
+### Example Domains
+- apiservice6132.com
+- nodehex4322.net
+- portalupdate6062.com
+- apidrive9724.net
+- basebyte3505.com
+- micrometrics5867.net
+- stattoken4114.com
+- edgetoken9792.net
+- cloudjob2242.com
+- appbyte5612.net
+</details>
 
 <details><summary>suppobox</summary>
 
